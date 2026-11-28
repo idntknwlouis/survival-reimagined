@@ -11,7 +11,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:ender_dust",
+          "name": "survival_reimagined:ender_dust",
           "weight": 10
         },
         {

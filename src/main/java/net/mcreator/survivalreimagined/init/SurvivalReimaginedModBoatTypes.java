@@ -14,7 +14,7 @@ public class SurvivalReimaginedModBoatTypes {
             ResourceLocation.fromNamespaceAndPath(SurvivalReimaginedMod.MODID, "wisteria_boat"),
             EntityType.Builder.<BoatEntity>of((type, level) ->
                     new BoatEntity(type, level, BoatEntity.CustomType.WISTERIA), MobCategory.MISC)
-                    .sized(1.375f, 0.5625f).build("wisteria_boat")
+                    .sized(1.375f, 0.5625f).build(null)
             );
 
     public static final EntityType<BoatEntity> RADIATED_BOAT = Registry.register(
@@ -22,7 +22,7 @@ public class SurvivalReimaginedModBoatTypes {
             ResourceLocation.fromNamespaceAndPath(SurvivalReimaginedMod.MODID, "radiated_boat"),
             EntityType.Builder.<BoatEntity>of((type, level) ->
                             new BoatEntity(type, level, BoatEntity.CustomType.RADIATED), MobCategory.MISC)
-                    .sized(1.375f, 0.5625f).build("radiated_boat")
+                    .sized(1.375f, 0.5625f).build(null)
     );
 
     public static final EntityType<BoatEntity> MANDARIN_BOAT = Registry.register(
@@ -30,7 +30,7 @@ public class SurvivalReimaginedModBoatTypes {
             ResourceLocation.fromNamespaceAndPath(SurvivalReimaginedMod.MODID, "mandarin_boat"),
             EntityType.Builder.<BoatEntity>of((type, level) ->
                             new BoatEntity(type, level, BoatEntity.CustomType.MANDARIN), MobCategory.MISC)
-                    .sized(1.375f, 0.5625f).build("mandarin_boat")
+                    .sized(1.375f, 0.5625f).build(null)
     );
 
     public static void register() {}

@@ -70,12 +70,6 @@ public final class SurvivalReimaginedModItems {
 	public static final RegistryEntry<Item> WISTERIA_SPIDER_LILY = block(SurvivalReimaginedModBlocks.WISTERIA_SPIDER_LILY);
 	public static final RegistryEntry<Item> WISTERIA_SAPLING = block(SurvivalReimaginedModBlocks.WISTERIA_SAPLING);
 	public static final RegistryEntry<Item> WISTERIA_LEAF_LITTER = block(SurvivalReimaginedModBlocks.WISTERIA_LEAF_LITTER);
-	public static final RegistryEntry<Item> SMALL_PALM_LOG = block(SurvivalReimaginedModBlocks.SMALL_PALM_LOG);
-	public static final RegistryEntry<Item> PALM_LOG = block(SurvivalReimaginedModBlocks.PALM_LOG);
-	public static final RegistryEntry<Item> PALM_LOG_BARKED_TOP = block(SurvivalReimaginedModBlocks.PALM_LOG_BARKED_TOP);
-	public static final RegistryEntry<Item> PALM_CROWN = block(SurvivalReimaginedModBlocks.PALM_CROWN);
-	public static final RegistryEntry<Item> PALM_LEAVES = block(SurvivalReimaginedModBlocks.PALM_LEAVES);
-	public static final RegistryEntry<Item> ALOE_VERA = block(SurvivalReimaginedModBlocks.ALOE_VERA);
 	public static final RegistryEntry<Item> SHALE_ROCK = block(SurvivalReimaginedModBlocks.SHALE_ROCK);
 	public static final RegistryEntry<Item> POLISHED_SHALE = block(SurvivalReimaginedModBlocks.POLISHED_SHALE);
 	public static final RegistryEntry<Item> POLISHED_SHALE_BRICKS = block(SurvivalReimaginedModBlocks.POLISHED_SHALE_BRICKS);
@@ -367,6 +361,7 @@ public final class SurvivalReimaginedModItems {
 	public static final RegistryEntry<Item> BLOCK_OF_RAW_MANGANESE = block(SurvivalReimaginedModBlocks.BLOCK_OF_RAW_MANGANESE);
 	public static final RegistryEntry<Item> MANGANITE_ORE = block(SurvivalReimaginedModBlocks.MANGANITE_ORE);
 	public static final RegistryEntry<Item> DEEPSLATE_MANGANITE_ORE = block(SurvivalReimaginedModBlocks.DEEPSLATE_MANGANITE_ORE);
+	public static final RegistryEntry<Item> BASALT_MANGANITE_ORE = block(SurvivalReimaginedModBlocks.BASALT_MANGANITE_ORE);
 	public static final RegistryEntry<Item> MANGANITE_BLOCK = block(SurvivalReimaginedModBlocks.MANGANITE_BLOCK);
 	public static final RegistryEntry<Item> MANGANITE = simple("manganite");
 	public static final RegistryEntry<Item> MANGANITE_NUGGET = simple("manganite_nugget");

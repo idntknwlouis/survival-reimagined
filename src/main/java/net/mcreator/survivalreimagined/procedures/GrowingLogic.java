@@ -131,8 +131,8 @@ public class GrowingLogic {
         }
 
         return getBlockNBTNumber(world, soilPos, "N") > 0
-                && getBlockNBTNumber(world, soilPos, "P") > 0
-                && getBlockNBTNumber(world, soilPos, "K") > 0;
+                || getBlockNBTNumber(world, soilPos, "P") > 0
+                || getBlockNBTNumber(world, soilPos, "K") > 0;
     }
 
     private static void handleCornAndFarmingFailure(LevelAccessor world, double x, double y, double z, BlockState blockState, BlockPos pos) {

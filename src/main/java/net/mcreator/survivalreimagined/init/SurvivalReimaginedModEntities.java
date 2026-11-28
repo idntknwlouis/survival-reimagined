@@ -50,7 +50,7 @@ public final class SurvivalReimaginedModEntities {
 	private static <T extends net.minecraft.world.entity.Entity> RegistryEntry<EntityType<T>> register(
 			String name, EntityType.Builder<T> builder) {
 		ResourceLocation id = SurvivalReimaginedMod.asResource(name);
-		EntityType<T> type = Registry.register(BuiltInRegistries.ENTITY_TYPE, id, builder.build(id.toString()));
+		EntityType<T> type = Registry.register(BuiltInRegistries.ENTITY_TYPE, id, builder.build(null));
 		return new RegistryEntry<>(id, type);
 	}
 

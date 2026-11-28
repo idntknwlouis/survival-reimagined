@@ -1,4 +1,7 @@
 {
   "replace": false,
-  "values": []
+  "values": [
+    "survival_reimagined:radiated_forest",
+    "survival_reimagined:wisteria_forest"
+  ]
 }

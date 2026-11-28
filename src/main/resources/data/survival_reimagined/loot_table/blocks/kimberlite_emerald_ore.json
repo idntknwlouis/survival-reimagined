@@ -94,7 +94,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:kimberlite_emerald_ore",
+          "name": "survival_reimagined:kimberlite_emerald_ore",
           "weight": 1,
           "conditions": [
             {
@@ -126,5 +126,5 @@
       ]
     }
   ],
-  "random_sequence": "minecraft:blocks/kimberlite_emerald_ore"
+  "random_sequence": "survival_reimagined:blocks/kimberlite_emerald_ore"
 }

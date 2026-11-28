@@ -70,7 +70,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "survival_reimagined:eye_of_ender_fusion_dust",
+          "name": "survival_reimagined:ender_dust",
           "weight": 1,
           "functions": [
             {

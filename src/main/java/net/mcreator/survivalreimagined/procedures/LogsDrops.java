@@ -68,11 +68,6 @@ public class LogsDrops {
             else if (state.is(Blocks.CRIMSON_STEM)) { drop(world, pos, Blocks.CRIMSON_STEM); }
             else if (state.is(Blocks.WARPED_STEM)) { drop(world, pos, Blocks.WARPED_STEM); }
             else if (state.is(SurvivalReimaginedModBlocks.RADIANT_LOG.get())) { drop(world, pos, SurvivalReimaginedModBlocks.RADIANT_LOG.get()); }
-            else if (state.is(TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(SurvivalReimaginedMod.MODID, "palm_logs")))) {
-                if (state.is(SurvivalReimaginedModBlocks.PALM_CROWN.get()) || state.is(SurvivalReimaginedModBlocks.SMALL_PALM_LOG.get())) { drop(world, pos, SurvivalReimaginedModBlocks.SMALL_PALM_LOG.get()); }
-                else if (state.is(SurvivalReimaginedModBlocks.PALM_LOG_BARKED_TOP.get())) { drop(world, pos, SurvivalReimaginedModBlocks.PALM_LOG_BARKED_TOP.get()); }
-                else if (state.is(SurvivalReimaginedModBlocks.PALM_LOG.get())) { drop(world, pos, SurvivalReimaginedModBlocks.PALM_LOG.get()); }
-            }
             else if (state.is(SurvivalReimaginedModBlocks.MANDARIN_LOG.get())) { drop(world, pos, SurvivalReimaginedModBlocks.MANDARIN_LOG.get()); }
         }
     }

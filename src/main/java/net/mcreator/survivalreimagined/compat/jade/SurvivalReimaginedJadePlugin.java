@@ -1,7 +1,6 @@
 package net.mcreator.survivalreimagined.compat.jade;
 
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.level.block.Block;
 import net.mcreator.survivalreimagined.SurvivalReimaginedMod;
 import net.mcreator.survivalreimagined.block.AdvancedAlloyForgeBlock;
 import net.mcreator.survivalreimagined.block.CampfireBlock;
@@ -60,20 +59,20 @@ public final class SurvivalReimaginedJadePlugin implements IWailaPlugin {
 		registration.registerBlockDataProvider(CrudeTorchJadeProvider.INSTANCE, CrudeTorchBlockEntity.class);
 		registration.registerBlockDataProvider(SoilNutrientsJadeProvider.INSTANCE, FertilitySoilBlockEntity.class);
 		registration.registerBlockDataProvider(SoilNutrientsJadeProvider.INSTANCE, CropGrowthBlockEntity.class);
-		registration.registerItemStorage(ForgeInventoryJadeProvider.INSTANCE, ForgeBlockEntity.class);
-		registration.registerItemStorage(ForgeInventoryJadeProvider.INSTANCE, AdvancedAlloyForgeBlockEntity.class);
+		registration.registerItemStorage(InventoryJadeProvider.INSTANCE, ForgeBlockEntity.class);
+		registration.registerItemStorage(InventoryJadeProvider.INSTANCE, AdvancedAlloyForgeBlockEntity.class);
 		// Override Jade's generic container item listing for the MPT; its custom
 		// progress component already displays the relevant input/output icons.
-		registration.registerItemStorage(ForgeInventoryJadeProvider.INSTANCE, MineralProcessingTableBlockEntity.class);
+		registration.registerItemStorage(InventoryJadeProvider.INSTANCE, MineralProcessingTableBlockEntity.class);
 		// The custom Millstone component already displays its input and output.
-		registration.registerItemStorage(ForgeInventoryJadeProvider.INSTANCE, MillstoneBlockEntity.class);
-		registration.registerItemStorage(ForgeInventoryJadeProvider.INSTANCE, DryingRackBlockEntity.class);
-		registration.registerItemStorage(ForgeInventoryJadeProvider.INSTANCE, MetalRefiningTableBlockEntity.class);
+		registration.registerItemStorage(InventoryJadeProvider.INSTANCE, MillstoneBlockEntity.class);
+		registration.registerItemStorage(InventoryJadeProvider.INSTANCE, DryingRackBlockEntity.class);
+		registration.registerItemStorage(InventoryJadeProvider.INSTANCE, MetalRefiningTableBlockEntity.class);
 		// The custom Rune Magic Infuser component displays its three inputs itself.
-		registration.registerItemStorage(ForgeInventoryJadeProvider.INSTANCE, RuneMagicInfuserBlockEntity.class);
-		registration.registerItemStorage(ForgeInventoryJadeProvider.INSTANCE, TanningBarrelBlockEntity.class);
+		registration.registerItemStorage(InventoryJadeProvider.INSTANCE, RuneMagicInfuserBlockEntity.class);
+		registration.registerItemStorage(InventoryJadeProvider.INSTANCE, TanningBarrelBlockEntity.class);
 		// The campfire component displays its fuel and cooking slots itself.
-		registration.registerItemStorage(ForgeInventoryJadeProvider.INSTANCE, CampfireBlockEntity.class);
+		registration.registerItemStorage(InventoryJadeProvider.INSTANCE, CampfireBlockEntity.class);
 	}
 
 	@Override
@@ -91,6 +90,6 @@ public final class SurvivalReimaginedJadePlugin implements IWailaPlugin {
 		registration.registerBlockComponent(CrudeTorchJadeProvider.INSTANCE, CrudeTorch.class);
 		registration.registerBlockComponent(SoilNutrientsJadeProvider.INSTANCE, FertilitySoilBlock.class);
 		registration.registerBlockComponent(SoilNutrientsJadeProvider.INSTANCE, SimpleAgeCropBlock.class);
-		registration.registerItemStorageClient(ForgeInventoryJadeProvider.INSTANCE);
+		registration.registerItemStorageClient(InventoryJadeProvider.INSTANCE);
 	}
 }

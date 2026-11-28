@@ -10,7 +10,6 @@ import net.mcreator.survivalreimagined.client.gui.AAFScriptureGUIScreen;
 import net.mcreator.survivalreimagined.client.gui.NPKValueOverlay;
 import net.mcreator.survivalreimagined.init.*;
 import net.mcreator.survivalreimagined.network.DynamicLightClientHandler;
-import net.mcreator.survivalreimagined.network.PlayerVariables;
 import net.mcreator.survivalreimagined.network.PlayerVariablesSyncMessage;
 import net.mcreator.survivalreimagined.network.SavedDataSyncMessage;
 import net.mcreator.survivalreimagined.network.gui.AAFScripturePageSyncPayload;
@@ -20,13 +19,11 @@ import net.mcreator.survivalreimagined.procedures.bloodmoon.BloodMoonTexture;
 import net.mcreator.survivalreimagined.util.*;
 import net.minecraft.client.renderer.BiomeColors;
 import net.minecraft.client.renderer.RenderType;
-import net.minecraft.client.renderer.Sheets;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
 
 import net.mcreator.survivalreimagined.client.model.ModelGasMask;
 import net.mcreator.survivalreimagined.client.model.Modelleaves;
 import net.mcreator.survivalreimagined.client.model.ModelCustomModel;
-import net.mcreator.survivalreimagined.client.renderer.block.PalmLeavesRenderer;
 import net.mcreator.survivalreimagined.client.renderer.block.BananaLeavesRenderer;
 import net.mcreator.survivalreimagined.client.renderer.BoarRenderer;
 import net.mcreator.survivalreimagined.client.renderer.SowRenderer;
@@ -46,21 +43,13 @@ import net.mcreator.survivalreimagined.client.model.Modelghost;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
 import net.mcreator.survivalreimagined.item.RuneItem;
-import net.minecraft.client.renderer.blockentity.SignRenderer;
 import net.minecraft.client.renderer.item.ItemProperties;
-import net.minecraft.core.component.DataComponents;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.server.packs.resources.ResourceManager;
 import net.minecraft.world.entity.EquipmentSlot;
 
 import static net.mcreator.survivalreimagined.init.SurvivalReimaginedModItems.*;
 
-import net.minecraft.world.entity.vehicle.Boat;
-import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.level.FoliageColor;
-import net.minecraft.world.level.block.Block;
-
-import static com.mojang.text2speech.Narrator.LOGGER;
 
 public class SurvivalReimaginedModClient implements ClientModInitializer {
 	@Override
@@ -89,7 +78,6 @@ public class SurvivalReimaginedModClient implements ClientModInitializer {
 		EntityModelLayerRegistry.registerModelLayer(ModelGasMask.LAYER_LOCATION, ModelGasMask::createBodyLayer);
 		EntityModelLayerRegistry.registerModelLayer(Modelleaves.LAYER_LOCATION, Modelleaves::createBodyLayer);
 		EntityModelLayerRegistry.registerModelLayer(ModelCustomModel.LAYER_LOCATION, ModelCustomModel::createBodyLayer);
-		BlockEntityRenderers.register(SurvivalReimaginedModBlockEntities.PALM_LEAVES.get(), PalmLeavesRenderer::new);
 		BlockEntityRenderers.register(SurvivalReimaginedModBlockEntities.BANANA_LEAVES.get(), BananaLeavesRenderer::new);
 		ArmorRenderer.register((matrices, vertexConsumers, stack, entity, slot, light, contextModel) -> {
 			if (slot != EquipmentSlot.HEAD) return;
@@ -126,10 +114,6 @@ public class SurvivalReimaginedModClient implements ClientModInitializer {
 		BlockRenderLayerMap.INSTANCE.putBlock(SurvivalReimaginedModBlocks.THIN_RADIATED_VINE_BASE.get(), RenderType.cutout());
 		BlockRenderLayerMap.INSTANCE.putBlock(SurvivalReimaginedModBlocks.THICK_RADIATED_VINES.get(), RenderType.cutout());
 		BlockRenderLayerMap.INSTANCE.putBlock(SurvivalReimaginedModBlocks.THICK_RADIATED_VINES_BASE.get(), RenderType.cutout());
-		BlockRenderLayerMap.INSTANCE.putBlock(SurvivalReimaginedModBlocks.SMALL_PALM_LOG.get(), RenderType.cutout());
-		BlockRenderLayerMap.INSTANCE.putBlock(SurvivalReimaginedModBlocks.PALM_CROWN.get(), RenderType.cutout());
-		BlockRenderLayerMap.INSTANCE.putBlock(SurvivalReimaginedModBlocks.PALM_LEAVES.get(), RenderType.cutout());
-		BlockRenderLayerMap.INSTANCE.putBlock(SurvivalReimaginedModBlocks.ALOE_VERA.get(), RenderType.cutout());
 		BlockRenderLayerMap.INSTANCE.putBlock(SurvivalReimaginedModBlocks.RADIATED_TALL_GRASS.get(), RenderType.cutout());
 		BlockRenderLayerMap.INSTANCE.putBlock(SurvivalReimaginedModBlocks.RADIATED_ORCHID.get(), RenderType.cutout());
 		BlockRenderLayerMap.INSTANCE.putBlock(SurvivalReimaginedModBlocks.WISTERIA_SPIDER_LILY.get(), RenderType.cutout());

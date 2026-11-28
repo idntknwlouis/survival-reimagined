@@ -54,14 +54,6 @@
       "required": false
     },
     {
-      "id": "#c:rough_ingots/redstone",
-      "required": false
-    },
-    {
-      "id": "#c:rough_ingots/zinc",
-      "required": false
-    },
-    {
       "id": "#c:rough_ingots/iron",
       "required": false
     }

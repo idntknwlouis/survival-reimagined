@@ -13,10 +13,13 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityTicker;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.BlockHitResult;
 import org.jetbrains.annotations.Nullable;
 
@@ -28,6 +31,19 @@ public class BerryPlantBlock extends SimpleAgeCropBlock {
 	public BerryPlantBlock(Supplier<? extends Item> berry) {
 		super(5);
 		this.berry = berry;
+	}
+
+	public static class Age5 extends SimpleAgeCropBlock {
+		public static final IntegerProperty AGE = IntegerProperty.create("age", 0, 5);
+
+		public Age5(boolean farmlandOnly, boolean triggersHempADV, Supplier<? extends Item> berry) {
+			super(AGE, 5, farmlandOnly, false);
+		}
+
+		@Override
+		protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+			builder.add(AGE);
+		}
 	}
 
 	@Override

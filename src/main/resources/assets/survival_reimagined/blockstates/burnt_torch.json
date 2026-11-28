@@ -4,6 +4,9 @@
     "facing=up": {
       "model": "survival_reimagined:block/burnt_torch"
     },
+    "facing=down": {
+      "model": "survival_reimagined:block/burnt_torch"
+    },
     "facing=north": {
       "model": "survival_reimagined:block/burnt_torch_wall",
       "y": 0

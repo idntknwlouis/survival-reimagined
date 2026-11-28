@@ -14,6 +14,7 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -84,12 +85,6 @@ public final class SurvivalReimaginedModBlocks {
 	public static final RegistryEntry<Block> WISTERIA_LEAF_LITTER = register("wisteria_leaf_litter", WisteriaLeafLitterBlock::new);
 	public static final RegistryEntry<Block> WISTERIA_FLOWER_UPPER = register("wisteria_flower_upper", () -> new WisteriaHangingFlowerBlock(true));
 	public static final RegistryEntry<Block> WISTERIA_FLOWER_LOWER = register("wisteria_flower_lower", () -> new WisteriaHangingFlowerBlock(false));
-	public static final RegistryEntry<Block> SMALL_PALM_LOG = register("small_palm_log", () -> new RotatedPillarBlock(BlockBehaviour.Properties.of().sound(SoundType.CHERRY_WOOD).strength(0.2f).noOcclusion()));
-	public static final RegistryEntry<Block> PALM_LOG = register("palm_log", () -> new RotatedPillarBlock(BlockBehaviour.Properties.of().sound(SoundType.CHERRY_WOOD).strength(2f)));
-	public static final RegistryEntry<Block> PALM_LOG_BARKED_TOP = register("palm_log_barked_top", () -> new RotatedPillarBlock(BlockBehaviour.Properties.of().sound(SoundType.CHERRY_WOOD).strength(2f).noOcclusion()));
-	public static final RegistryEntry<Block> PALM_CROWN = register("palm_crown", () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.CHERRY_WOOD).strength(2f).noOcclusion()));
-	public static final RegistryEntry<Block> PALM_LEAVES = register("palm_leaves", PalmLeavesBlock::new);
-	public static final RegistryEntry<Block> ALOE_VERA = register("aloe_vera", () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.CROP).strength(0.2f).noCollission().noOcclusion()));
 	public static final RegistryEntry<Block> SHALE_ROCK = register("shale_rock", ShaleRockBlock::new);
 	public static final RegistryEntry<Block> RYE_SEEDS = register("rye_seeds", () -> new SimpleAgeCropBlock.Age6(true, false));
 	public static final RegistryEntry<Block> SPELT_SEEDS = register("spelt_seeds", () -> new SimpleAgeCropBlock.Age6(true, false));
@@ -101,8 +96,8 @@ public final class SurvivalReimaginedModBlocks {
 	public static final RegistryEntry<Block> WILD_WHEAT = register("wild_wheat", () -> new SimpleAgeCropBlock.Age7(false, false));
 	public static final RegistryEntry<Block> WILD_POTATOES = register("wild_potatoes", () -> new SimpleAgeCropBlock.Age3(false, false));
 	public static final RegistryEntry<Block> WILD_BEETROOT = register("wild_beetroot", () -> new SimpleAgeCropBlock.Age3(false, false));
-	public static final RegistryEntry<Block> STRAWBERRY_PLANT = register("strawberry_plant", () -> new BerryPlantBlock(() -> SurvivalReimaginedModItems.STRAWBERRY.get()));
-	public static final RegistryEntry<Block> RASPBERRY_PLANT = register("raspberry_plant", () -> new BerryPlantBlock(() -> SurvivalReimaginedModItems.RASPBERRY.get()));
+	public static final RegistryEntry<Block> STRAWBERRY_PLANT = register("strawberry_plant", () -> new BerryPlantBlock.Age5(false, false, () -> SurvivalReimaginedModItems.STRAWBERRY.get()));
+	public static final RegistryEntry<Block> RASPBERRY_PLANT = register("raspberry_plant", () -> new BerryPlantBlock.Age5(false, false, () -> SurvivalReimaginedModItems.RASPBERRY.get()));
 	public static final RegistryEntry<Block> CORN_STALK_BOTTOM = register("corn_stalk_bottom", () -> new CornStalkBottomBlock(BlockBehaviour.Properties.of().instabreak().sound(SoundType.CROP).noOcclusion().noCollission()));
 	public static final RegistryEntry<Block> CORN_STALK_MIDDLE = register("corn_stalk_middle", () -> new CornStalkMiddleBlock(BlockBehaviour.Properties.of().instabreak().sound(SoundType.CROP).noOcclusion().noCollission()));
 	public static final RegistryEntry<Block> CORN_STALK_TOP = register("corn_stalk_top", () -> new CornStalkTopBlock(BlockBehaviour.Properties.of().instabreak().sound(SoundType.CROP).noOcclusion().noCollission()));
@@ -148,6 +143,7 @@ public final class SurvivalReimaginedModBlocks {
 	public static final RegistryEntry<Block> BLOCK_OF_RAW_MANGANESE = register("block_of_raw_manganese", () -> new Block(BlockBehaviour.Properties.of().strength(5f, 6f).requiresCorrectToolForDrops()));
 	public static final RegistryEntry<Block> MANGANITE_ORE = register("manganite_ore", () -> new Block(BlockBehaviour.Properties.of().sound(SurvivalReimaginedModSoundTypes.METAL_STONE_ORE).strength(3f).requiresCorrectToolForDrops()));
 	public static final RegistryEntry<Block> DEEPSLATE_MANGANITE_ORE = register("deepslate_manganite_ore", () -> new Block(BlockBehaviour.Properties.of().sound(SurvivalReimaginedModSoundTypes.METAL_DEEPSLATE_ORE).strength(4.5f, 3f).requiresCorrectToolForDrops()));
+	public static final RegistryEntry<Block> BASALT_MANGANITE_ORE = register("basalt_manganite_ore", () -> new Block(BlockBehaviour.Properties.of().sound(SurvivalReimaginedModSoundTypes.METAL_BASALT_ORE).strength(3f).requiresCorrectToolForDrops()));
 	public static final RegistryEntry<Block> MANGANITE_BLOCK = register("manganite_block", () -> new Block(BlockBehaviour.Properties.of().strength(5f, 6f).requiresCorrectToolForDrops()));
 	public static final RegistryEntry<Block> BLOCK_OF_MANGANESE = register("block_of_manganese", () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.METAL).strength(5f, 6f).requiresCorrectToolForDrops()));
 	public static final RegistryEntry<Block> BLOCK_OF_STEEL = register("block_of_steel", () -> new Block(BlockBehaviour.Properties.of().sound(SurvivalReimaginedModSoundTypes.STEEL).strength(6f, 7f).requiresCorrectToolForDrops()));
@@ -408,7 +404,7 @@ public final class SurvivalReimaginedModBlocks {
 	public static final RegistryEntry<Block> SULFUR_ORE = register("sulfur_ore", () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.STONE).strength(3,3).requiresCorrectToolForDrops()));
 	public static final RegistryEntry<Block> NITRE_BLOCK = register("nitre_block", () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.TUFF).strength(1.5f, 6)));
 	public static final RegistryEntry<Block> STRIPPED_WISTERIA_LOG = register("stripped_wisteria_log", () -> new RotatedPillarBlock(BlockBehaviour.Properties.of().sound(SoundType.CHERRY_WOOD).strength(2,3)));
-	public static final RegistryEntry<Block> WISTERIA_WOOD = register("wisteria_wood", () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.CHERRY_WOOD).strength(2,3)));
+	public static final RegistryEntry<Block> WISTERIA_WOOD = register("wisteria_wood", () -> new RotatedPillarBlock(BlockBehaviour.Properties.of().sound(SoundType.CHERRY_WOOD).strength(2,3)));
 	public static final RegistryEntry<Block> WISTERIA_PLANKS = register("wisteria_planks", () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.CHERRY_WOOD).strength(2,3)));
 	public static final RegistryEntry<Block> WISTERIA_STAIRS = register("wisteria_stairs", () -> new StairBlock(WISTERIA_PLANKS.get().defaultBlockState(), BlockBehaviour.Properties.of().sound(SoundType.CHERRY_WOOD).strength(2,3)));
 	public static final RegistryEntry<Block> WISTERIA_SLAB = register("wisteria_slab", () -> new SlabBlock(BlockBehaviour.Properties.of().sound(SoundType.CHERRY_WOOD).strength(2,3)));

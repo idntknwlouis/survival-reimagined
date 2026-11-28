@@ -61,22 +61,6 @@
       }
     ]
   },
-  "chimes": {
-    "sounds": [
-      {
-        "name": "survival_reimagined:chimes",
-        "stream": false
-      },
-      {
-        "name": "survival_reimagined:chimes2",
-        "stream": false
-      },
-      {
-        "name": "survival_reimagined:chimes3",
-        "stream": false
-      }
-    ]
-  },
   "bloodzombie_hurt": {
     "subtitle": "subtitles.bloodzombie_hurt",
     "sounds": [

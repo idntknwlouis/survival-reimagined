@@ -3,9 +3,10 @@ package net.mcreator.survivalreimagined.compat.jade;
 import java.util.ArrayList;
 import java.util.List;
 
+import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
 import net.mcreator.survivalreimagined.block.entity.AdvancedAlloyForgeBlockEntity;
 import net.mcreator.survivalreimagined.block.entity.ForgeBlockEntity;
 import net.mcreator.survivalreimagined.init.SurvivalReimaginedModItems;
@@ -16,7 +17,7 @@ import snownee.jade.api.view.IServerExtensionProvider;
 import snownee.jade.api.view.ItemView;
 import snownee.jade.api.view.ViewGroup;
 
-public enum ForgeInventoryJadeProvider implements
+public enum InventoryJadeProvider implements
         IServerExtensionProvider<ItemStack>,
         IClientExtensionProvider<ItemStack, ItemView> {
     INSTANCE;
@@ -41,7 +42,7 @@ public enum ForgeInventoryJadeProvider implements
             }
         } else if (accessor.getTarget() instanceof ForgeBlockEntity forge) {
             ItemStack fuel = forge.getItem(2);
-            if (fuel.is(Items.COAL) || fuel.is(Items.CHARCOAL)) {
+            if (fuel.is(TagKey.create(Registries.ITEM, ResourceLocation.parse("c:fuels")))) {
                 visibleItems.add(fuel.copy());
             }
         }

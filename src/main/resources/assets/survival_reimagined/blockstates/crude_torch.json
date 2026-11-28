@@ -7,6 +7,12 @@
     "facing=up,lit=true": {
       "model": "survival_reimagined:block/crude_torch_lit"
     },
+    "facing=down,lit=false": {
+      "model": "survival_reimagined:block/crude_torch"
+    },
+    "facing=down,lit=true": {
+      "model": "survival_reimagined:block/crude_torch_lit"
+    },
     "facing=north,lit=false": {
       "model": "survival_reimagined:block/crude_torch_wall",
       "y": 0

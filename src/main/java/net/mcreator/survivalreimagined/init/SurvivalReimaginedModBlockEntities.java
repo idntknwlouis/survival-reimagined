@@ -20,10 +20,6 @@ import java.util.function.Supplier;
 import java.util.stream.Stream;
 
 public final class SurvivalReimaginedModBlockEntities {
-    public static final RegistryEntry<BlockEntityType<PalmLeavesBlockEntity>> PALM_LEAVES = register(
-            "palm_leaves",
-            BlockEntityType.Builder.of(PalmLeavesBlockEntity::new, SurvivalReimaginedModBlocks.PALM_LEAVES.get()).build(null)
-    );
     public static final RegistryEntry<BlockEntityType<BananaLeavesBlockEntity>> BANANA_LEAVES = register(
             "banana_leaves",
             BlockEntityType.Builder.of(BananaLeavesBlockEntity::new, SurvivalReimaginedModBlocks.BANANA_LEAVES.get()).build(null)

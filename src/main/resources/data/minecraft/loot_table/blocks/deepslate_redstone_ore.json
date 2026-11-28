@@ -9,7 +9,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_reimagined:raw_redstone",
+          "name": "minecraft:redstone",
           "weight": 1,
           "conditions": [
             {
@@ -53,7 +53,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "survival_reimagined:redstone_chunk",
+          "name": "minecraft:redstone",
           "weight": 20,
           "conditions": [
             {

@@ -167,6 +167,14 @@ public class RMIMenu extends AbstractContainerMenu {
 		player.giveExperienceLevels(-cost);
 		player.level().playSound(null, blockPos, SoundEvents.ENCHANTMENT_TABLE_USE, SoundSource.BLOCKS, 0.8f, 1f);
 		player.level().playSound(null, blockPos, SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.BLOCKS, 1.3f, 1f);
+		if (player instanceof ServerPlayer serverPlayer) {
+			var advancement = serverPlayer.server.getAdvancements().get(ResourceLocation.parse("survival_reimagined:infused_tool"));
+
+			if (advancement != null) {
+				var progress = serverPlayer.getAdvancements().getOrStartProgress(advancement);
+				if (!progress.isDone()) serverPlayer.getAdvancements().award(advancement, "infused_tool_0");
+			}
+		}
 		container.setChanged();
 		if (player instanceof ServerPlayer serverPlayer) awardAdvancement(serverPlayer, "gem_runes");
 		return true;
