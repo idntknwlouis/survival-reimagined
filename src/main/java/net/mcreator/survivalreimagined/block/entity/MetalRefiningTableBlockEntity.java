@@ -42,6 +42,7 @@ public class MetalRefiningTableBlockEntity extends RandomizableContainerBlockEnt
 	private static final int[] SLOTS = IntStream.range(0, CONTAINER_SIZE).toArray();
 
 	private NonNullList<ItemStack> stacks = NonNullList.withSize(CONTAINER_SIZE, ItemStack.EMPTY);
+	private long lastAnvilSoundGameTime = Long.MIN_VALUE;
 
 	public MetalRefiningTableBlockEntity(BlockPos pos, BlockState state) {
 		super(SurvivalReimaginedModBlockEntities.METAL_REFINING_TABLE.get(), pos, state);
@@ -129,7 +130,14 @@ public class MetalRefiningTableBlockEntity extends RandomizableContainerBlockEnt
 			hammer.hurtAndBreak(1, serverLevel, null, item -> {});
 		}
 		if (this.level != null) {
-			this.level.playSound(null, this.worldPosition, SoundEvents.ANVIL_USE, SoundSource.BLOCKS, 1.0F, 0.8F);
+			long gameTime = this.level.getGameTime();
+			// A result interaction can be processed more than once in the same tick
+			// (for example, while collecting multiple output items). Keep the
+			// anvil feedback to one sound per actual game tick.
+			if (this.lastAnvilSoundGameTime != gameTime) {
+				this.level.playSound(null, this.worldPosition, SoundEvents.ANVIL_USE, SoundSource.BLOCKS, 1.0F, 0.8F);
+				this.lastAnvilSoundGameTime = gameTime;
+			}
 		}
 		if (player instanceof ServerPlayer serverPlayer && output.is(TagKey.create(Registries.ITEM, ResourceLocation.parse("c:soft_metals")))) {
 			AdvancementHolder advancement = serverPlayer.server.getAdvancements().get(ResourceLocation.parse("survival_reimagined:quick_metal"));
