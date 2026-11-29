@@ -1,8 +1,8 @@
 {
-  "parent": "survival_reimagined:custom/ripe_cherries",
+  "parent": "survival_reimagined:custom/cherries_ripe",
   "textures": {
-    "all": "survival_reimagined:block/ripe_cherries",
-    "particle": "survival_reimagined:block/ripe_cherries"
+    "all": "survival_reimagined:block/cherries_ripe",
+    "particle": "survival_reimagined:block/cherries_ripe"
   },
   "render_type": "solid"
 }
