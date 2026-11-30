@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:raw_copper_block",
+    {
+      "id": "create:raw_zinc_block",
+      "required": false
+    }
+  ]
+}
