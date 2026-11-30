@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "create:raw_zinc",
+      "required": false
+    },
+    "survival_reimagined:raw_zinc_nugget"
+  ]
+}

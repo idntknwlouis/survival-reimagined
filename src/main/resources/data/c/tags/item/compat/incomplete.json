@@ -2,47 +2,7 @@
   "replace": false,
   "values": [
     {
-      "id": "survival_reimagined:maple_bark_ru",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:brimwood_bark",
-      "required": false
-    },
-    {
       "id": "survival_reimagined:alpha_oak_bark",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:fir_bark",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:magnoila_bark",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:silver_birch_bark",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:dead_bark",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:cobalt_bark",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:white_sandstone_chunk",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:orange_sand_pile",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:maple_bark",
       "required": false
     },
     {
@@ -50,11 +10,55 @@
       "required": false
     },
     {
-      "id": "survival_reimagined:redwood_bark",
+      "id": "survival_reimagined:baobab_bark",
       "required": false
     },
     {
-      "id": "survival_reimagined:palm_bark",
+      "id": "survival_reimagined:black_sand_pile",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:black_sandstone_chunk",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:blackwood_bark",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:brimstone_rock",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:brimwood_bark",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:cobalt_bark",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:cypress_bark",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:dead_bark",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:dead_bark_ru",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:empyreal_bark",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:eucalyptus_bark",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:fir_bark",
       "required": false
     },
     {
@@ -66,7 +70,7 @@
       "required": false
     },
     {
-      "id": "survival_reimagined:pine_bark_ru",
+      "id": "survival_reimagined:joshua_bark",
       "required": false
     },
     {
@@ -74,43 +78,7 @@
       "required": false
     },
     {
-      "id": "survival_reimagined:black_sandstone_chunk",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:palm_bark_ru",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:redwood_bark_ru",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:mahogany_bark",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:pine_bark",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:dead_bark_ru",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:willow_bark",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:thermal_calcite_rock",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:mauve_bark",
-      "required": false
-    },
-    {
-      "id": "survival_reimagined:joshua_bark",
+      "id": "survival_reimagined:larch_bark",
       "required": false
     },
     {
@@ -118,27 +86,27 @@
       "required": false
     },
     {
-      "id": "survival_reimagined:socotra_bark",
+      "id": "survival_reimagined:magnoila_bark",
       "required": false
     },
     {
-      "id": "survival_reimagined:larch_bark",
+      "id": "survival_reimagined:mahogany_bark",
       "required": false
     },
     {
-      "id": "survival_reimagined:white_sand_pile",
+      "id": "survival_reimagined:maple_bark",
       "required": false
     },
     {
-      "id": "survival_reimagined:empyreal_bark",
+      "id": "survival_reimagined:maple_bark_ru",
       "required": false
     },
     {
-      "id": "survival_reimagined:willow_bark_ru",
+      "id": "survival_reimagined:mauve_bark",
       "required": false
     },
     {
-      "id": "survival_reimagined:eucalyptus_bark",
+      "id": "survival_reimagined:orange_sand_pile",
       "required": false
     },
     {
@@ -146,27 +114,63 @@
       "required": false
     },
     {
+      "id": "survival_reimagined:palm_bark",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:palm_bark_ru",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:pine_bark",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:pine_bark_ru",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:redwood_bark",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:redwood_bark_ru",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:silver_birch_bark",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:socotra_bark",
+      "required": false
+    },
+    {
+      "id": "survival_reimagined:thermal_calcite_rock",
+      "required": false
+    },
+    {
       "id": "survival_reimagined:umbran_b_ark",
       "required": false
     },
     {
-      "id": "survival_reimagined:black_sand_pile",
+      "id": "survival_reimagined:white_sand_pile",
       "required": false
     },
     {
-      "id": "survival_reimagined:cypress_bark",
+      "id": "survival_reimagined:white_sandstone_chunk",
       "required": false
     },
     {
-      "id": "survival_reimagined:baobab_bark",
+      "id": "survival_reimagined:willow_bark",
       "required": false
     },
     {
-      "id": "survival_reimagined:brimstone_rock",
+      "id": "survival_reimagined:willow_bark_ru",
       "required": false
     },
     {
-      "id": "survival_reimagined:blackwood_bark",
+      "id": "survival_reimagined:wisteria_bark",
       "required": false
     }
   ]
