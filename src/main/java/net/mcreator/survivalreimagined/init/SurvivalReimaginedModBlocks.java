@@ -68,6 +68,13 @@ public final class SurvivalReimaginedModBlocks {
 	public static final RegistryEntry<Block> GOAT_HEAD = register("goat_head", () -> new CarcassPartBlock(Block.box(5.5, 0, 3, 10.5, 7, 13)));
 	public static final RegistryEntry<Block> GOAT_LEG = register("goat_leg", () -> new CarcassPartBlock(Block.box(6.5, 0, 6.5, 9.5, 10, 9.5)));
 	public static final RegistryEntry<Block> CHICKEN_CARCASS = register("chicken_carcass", () -> new CarcassBlock(CarcassBlock.Species.CHICKEN));
+	public static final RegistryEntry<Block> LIMESTONE_ROCK = register("limestone_rock", () -> new SurfaceRockBlock(() -> SurvivalReimaginedModItems.LIMESTONE_ROCK.get()));
+	public static final RegistryEntry<Block> VERIDIUM_ROCK = register("veridium_rock", () -> new SurfaceRockBlock(() -> SurvivalReimaginedModItems.VERIDIUM_ROCK.get()));
+	public static final RegistryEntry<Block> OCHRUM_ROCK = register("ochrum_rock", () -> new SurfaceRockBlock(() -> SurvivalReimaginedModItems.OCHRUM_ROCK.get()));
+	public static final RegistryEntry<Block> CRIMSITE_ROCK = register("crimsite_rock", () -> new SurfaceRockBlock(() -> SurvivalReimaginedModItems.CRIMSITE_ROCK.get()));
+	public static final RegistryEntry<Block> SCORCHIA_ROCK = register("scorchia_rock", () -> new SurfaceRockBlock(() -> SurvivalReimaginedModItems.SCORCHIA_ROCK.get()));
+	public static final RegistryEntry<Block> ASURINE_CRYSTAL = register("asurine_crystal", () -> new SurfaceRockBlock(() -> SurvivalReimaginedModItems.ASURINE_CRYSTAL.get()));
+	public static final RegistryEntry<Block> SCORIA_ROCK = register("scoria_rock", () -> new SurfaceRockBlock(() -> SurvivalReimaginedModItems.SCORIA_ROCK.get()));
 	public static final RegistryEntry<Block> STONE_ROCK = register("stone_rock", () -> new SurfaceRockBlock(() -> SurvivalReimaginedModItems.STONE_ROCK.get()));
 	public static final RegistryEntry<Block> OBSIDIAN_ROCK = register("obsidian_rock", () -> new SurfaceRockBlock(() -> SurvivalReimaginedModItems.OBSIDIAN_ROCK.get()));
 	public static final RegistryEntry<Block> SHALE = register("shale", ShaleBlock::new);
