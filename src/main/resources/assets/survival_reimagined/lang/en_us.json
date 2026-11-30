@@ -665,7 +665,6 @@
   "item.survival_reimagined.gas_mask_helmet": "Gas Mask",
   "advancements.bronze_ingots.descr": "Use an Ingot Mold to make Bronze Ingots",
   "block.survival_reimagined.deepslate_uranophane_ore": "Deepslate Uranophane Ore",
-  "item_group.survival_reimagined.sr_compat_items": "SR Compat Items",
   "item_group.survival_reimagined.survival_reimagined": "Survival Reimagined",
   "item.survival_reimagined.rough_diamond": "Rough Diamond",
   "advancements.wood_set.title": "Wood Set",
@@ -1307,5 +1306,6 @@
   "block.survival_reimagined.granite_rock": "Granite Rock",
   "block.survival_reimagined.mossy_stone_rock": "Mossy Stone Rock",
   "block.survival_reimagined.netherrack_rock": "Netherrack Rock",
-  "block.survival_reimagined.tuff_rock": "Tuff Rock"
+  "block.survival_reimagined.tuff_rock": "Tuff Rock",
+  "item_group.survival_reimagined.survival_reimagined_compat": "Survival Reimagined: Compat Items"
 }
