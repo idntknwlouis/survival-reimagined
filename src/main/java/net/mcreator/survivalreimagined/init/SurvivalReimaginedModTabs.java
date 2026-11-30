@@ -18,8 +18,14 @@ import java.util.Comparator;
 import java.util.List;
 
 public final class SurvivalReimaginedModTabs {
-	public static final RegistryEntry<CreativeModeTab> SURVIVAL_REIMAGINED = registerTab();
-	public static final RegistryEntry<CreativeModeTab> SR_COMPAT_ITEMS = registerCompatTab();
+	public static final RegistryEntry<CreativeModeTab> SURVIVAL_REIMAGINED;
+	public static final RegistryEntry<CreativeModeTab> SR_COMPAT_ITEMS;
+
+	// Register the primary mod tab first so it precedes the compatibility tab in the creative inventory.
+	static {
+		SURVIVAL_REIMAGINED = registerTab();
+		SR_COMPAT_ITEMS = registerCompatTab();
+	}
 
 	private static RegistryEntry<CreativeModeTab> registerCompatTab() {
 		var id = SurvivalReimaginedMod.asResource("survival_reimagined_compat");
