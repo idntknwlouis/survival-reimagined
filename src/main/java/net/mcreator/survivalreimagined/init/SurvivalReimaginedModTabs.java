@@ -37,6 +37,78 @@ public final class SurvivalReimaginedModTabs {
 					output.accept(SurvivalReimaginedModItems.SCORCHIA_ROCK.get());
 					output.accept(SurvivalReimaginedModItems.ASURINE_CRYSTAL.get());
 					output.accept(SurvivalReimaginedModItems.SCORIA_ROCK.get());
+					output.accept(SurvivalReimaginedModItems.BLACK_SAND_PILE.get());
+					output.accept(SurvivalReimaginedModItems.ORANGE_SAND_PILE.get());
+					output.accept(SurvivalReimaginedModItems.WHITE_SAND_PILE.get());
+					output.accept(SurvivalReimaginedModItems.BLACK_SANDSTONE_CHUNK.get());
+					output.accept(SurvivalReimaginedModItems.ORANGE_SANDSTONE_CHUNK.get());
+					output.accept(SurvivalReimaginedModItems.WHITE_SANDSTONE_CHUNK.get());
+					output.accept(SurvivalReimaginedModItems.THERMAL_CALCITE_ROCK.get());
+					output.accept(SurvivalReimaginedModItems.BRIMSTONE_ROCK.get());
+					output.accept(SurvivalReimaginedModItems.FIR_BARK.get());
+					output.accept(SurvivalReimaginedModItems.PINE_BARK.get());
+					output.accept(SurvivalReimaginedModItems.MAPLE_BARK.get());
+					output.accept(SurvivalReimaginedModItems.REDWOOD_BARK.get());
+					output.accept(SurvivalReimaginedModItems.MAHOGANY_BARK.get());
+					output.accept(SurvivalReimaginedModItems.JACARANDA_BARK.get());
+					output.accept(SurvivalReimaginedModItems.PALM_BARK.get());
+					output.accept(SurvivalReimaginedModItems.WILLOW_BARK.get());
+					output.accept(SurvivalReimaginedModItems.DEAD_BARK.get());
+					output.accept(SurvivalReimaginedModItems.MAGIC_BARK.get());
+					output.accept(SurvivalReimaginedModItems.UMBRAN_B_ARK.get());
+					output.accept(SurvivalReimaginedModItems.EMPYREAL_BARK.get());
+					output.accept(SurvivalReimaginedModItems.HELL_BARK.get());
+					output.accept(SurvivalReimaginedModItems.PINE_BARK_RU.get());
+					output.accept(SurvivalReimaginedModItems.WILLOW_BARK_RU.get());
+					output.accept(SurvivalReimaginedModItems.REDWOOD_BARK_RU.get());
+					output.accept(SurvivalReimaginedModItems.MAGNOILA_BARK.get());
+					output.accept(SurvivalReimaginedModItems.KAPOK_BARK.get());
+					output.accept(SurvivalReimaginedModItems.LARCH_BARK.get());
+					output.accept(SurvivalReimaginedModItems.EUCALYPTUS_BARK.get());
+					output.accept(SurvivalReimaginedModItems.CYPRESS_BARK.get());
+					output.accept(SurvivalReimaginedModItems.SOCOTRA_BARK.get());
+					output.accept(SurvivalReimaginedModItems.MAUVE_BARK.get());
+					output.accept(SurvivalReimaginedModItems.MAPLE_BARK_RU.get());
+					output.accept(SurvivalReimaginedModItems.DEAD_BARK_RU.get());
+					output.accept(SurvivalReimaginedModItems.COBALT_BARK.get());
+					output.accept(SurvivalReimaginedModItems.BRIMWOOD_BARK.get());
+					output.accept(SurvivalReimaginedModItems.BAOBAB_BARK.get());
+					output.accept(SurvivalReimaginedModItems.SILVER_BIRCH_BARK.get());
+					output.accept(SurvivalReimaginedModItems.ASHEN_BARK.get());
+					output.accept(SurvivalReimaginedModItems.JOSHUA_BARK.get());
+					output.accept(SurvivalReimaginedModItems.ALPHA_OAK_BARK.get());
+					output.accept(SurvivalReimaginedModItems.BLACKWOOD_BARK.get());
+					output.accept(SurvivalReimaginedModItems.PALM_BARK_RU.get());
+					output.accept(SurvivalReimaginedModItems.ARGILLITE_ROCK.get());
+					output.accept(SurvivalReimaginedModItems.VOLCANIC_ASH_PILE.get());
+					output.accept(SurvivalReimaginedModItems.ASH_PILE.get());
+					output.accept(SurvivalReimaginedModItems.SILT_MUD_PILE.get());
+					output.accept(SurvivalReimaginedModItems.SILT_COARSE_DIRT_PILE.get());
+					output.accept(SurvivalReimaginedModItems.SILT_DIRT_PILE.get());
+					output.accept(SurvivalReimaginedModItems.PEAT_PILE.get());
+					output.accept(SurvivalReimaginedModItems.PEAT_COARSE_DIRT_PILE.get());
+					output.accept(SurvivalReimaginedModItems.PEAT_MUD_PILE.get());
+					output.accept(SurvivalReimaginedModItems.ASHEN_DIRT_PILE.get());
+					output.accept(SurvivalReimaginedModItems.CHALK_ROCK.get());
+					output.accept(SurvivalReimaginedModItems.ALPHA_OAK_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.BAOBAB_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.BLACKWOOD_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.BRIMWOOD_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.COBALT_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.CYPRESS_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.DEAD_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.EUCALYPTUS_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.JOSHUA_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.KAPOK_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.LARCH_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.MAGNOLIA_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.MAPLE_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.MAUVE_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.PALM_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.PINE_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.REDWOOD_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.SOCOTRA_PLANK.get());
+					output.accept(SurvivalReimaginedModItems.WILLOW_PLANK.get());
 				})
 				.build();
 		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, id, tab);
@@ -53,7 +125,79 @@ public final class SurvivalReimaginedModTabs {
 				|| path.equals("crimsite_rock")
 				|| path.equals("scorchia_rock")
 				|| path.equals("asurine_crystal")
-				|| path.equals("scoria_rock");
+				|| path.equals("scoria_rock")
+				|| path.equals("black_sand_pile")
+				|| path.equals("orange_sand_pile")
+				|| path.equals("white_sand_pile")
+				|| path.equals("black_sandstone_chunk")
+				|| path.equals("orange_sandstone_chunk")
+				|| path.equals("white_sandstone_chunk")
+				|| path.equals("thermal_calcite_rock")
+				|| path.equals("brimstone_rock")
+				|| path.equals("fir_bark")
+				|| path.equals("pine_bark")
+				|| path.equals("maple_bark")
+				|| path.equals("redwood_bark")
+				|| path.equals("mahogany_bark")
+				|| path.equals("jacaranda_bark")
+				|| path.equals("palm_bark")
+				|| path.equals("willow_bark")
+				|| path.equals("dead_bark")
+				|| path.equals("magic_bark")
+				|| path.equals("umbran_b_ark")
+				|| path.equals("empyreal_bark")
+				|| path.equals("hell_bark")
+				|| path.equals("pine_bark_ru")
+				|| path.equals("willow_bark_ru")
+				|| path.equals("redwood_bark_ru")
+				|| path.equals("magnoila_bark")
+				|| path.equals("kapok_bark")
+				|| path.equals("larch_bark")
+				|| path.equals("eucalyptus_bark")
+				|| path.equals("cypress_bark")
+				|| path.equals("socotra_bark")
+				|| path.equals("mauve_bark")
+				|| path.equals("maple_bark_ru")
+				|| path.equals("dead_bark_ru")
+				|| path.equals("cobalt_bark")
+				|| path.equals("brimwood_bark")
+				|| path.equals("baobab_bark")
+				|| path.equals("silver_birch_bark")
+				|| path.equals("ashen_bark")
+				|| path.equals("joshua_bark")
+				|| path.equals("alpha_oak_bark")
+				|| path.equals("blackwood_bark")
+				|| path.equals("palm_bark_ru")
+				|| path.equals("argillite_rock")
+				|| path.equals("volcanic_ash_pile")
+				|| path.equals("ash_pile")
+				|| path.equals("silt_mud_pile")
+				|| path.equals("silt_coarse_dirt_pile")
+				|| path.equals("silt_dirt_pile")
+				|| path.equals("peat_pile")
+				|| path.equals("peat_coarse_dirt_pile")
+				|| path.equals("peat_mud_pile")
+				|| path.equals("ashen_dirt_pile")
+				|| path.equals("chalk_rock")
+				|| path.equals("alpha_oak_plank")
+				|| path.equals("baobab_plank")
+				|| path.equals("blackwood_plank")
+				|| path.equals("brimwood_plank")
+				|| path.equals("cobalt_plank")
+				|| path.equals("cypress_plank")
+				|| path.equals("dead_plank")
+				|| path.equals("eucalyptus_plank")
+				|| path.equals("joshua_plank")
+				|| path.equals("kapok_plank")
+				|| path.equals("larch_plank")
+				|| path.equals("magnolia_plank")
+				|| path.equals("maple_plank")
+				|| path.equals("mauve_plank")
+				|| path.equals("palm_plank")
+				|| path.equals("pine_plank")
+				|| path.equals("redwood_plank")
+				|| path.equals("socotra_plank")
+				|| path.equals("willow_plank");
 	}
 
 	private SurvivalReimaginedModTabs() {
