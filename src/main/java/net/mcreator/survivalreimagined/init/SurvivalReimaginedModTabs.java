@@ -22,9 +22,9 @@ public final class SurvivalReimaginedModTabs {
 	public static final RegistryEntry<CreativeModeTab> SR_COMPAT_ITEMS = registerCompatTab();
 
 	private static RegistryEntry<CreativeModeTab> registerCompatTab() {
-		var id = SurvivalReimaginedMod.asResource("sr_compat_items");
+		var id = SurvivalReimaginedMod.asResource("survival_reimagined_compat");
 		CreativeModeTab tab = FabricItemGroup.builder()
-				.title(Component.translatable("item_group.survival_reimagined.sr_compat_items"))
+				.title(Component.translatable("item_group.survival_reimagined.survival_reimagined_compat"))
 				.icon(() -> new ItemStack(SurvivalReimaginedModItems.HEART.get()))
 				.displayItems((parameters, output) -> {
 					output.accept(SurvivalReimaginedModItems.ROUGH_ZINC.get());
