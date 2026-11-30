@@ -115,10 +115,6 @@ public final class SurvivalReimaginedModTabs {
 					output.accept(SurvivalReimaginedModItems.REDWOOD_PLANK.get());
 					output.accept(SurvivalReimaginedModItems.SOCOTRA_PLANK.get());
 					output.accept(SurvivalReimaginedModItems.WILLOW_PLANK.get());
-					output.accept(SurvivalReimaginedModItems.STEEL_HOE);
-					output.accept(SurvivalReimaginedModItems.STEEL_SAW);
-					output.accept(SurvivalReimaginedModItems.DIAMOND_SAW);
-					output.accept(SurvivalReimaginedModItems.GHOST_SPAWN_EGG.get());
 				})
 				.build();
 		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, id, tab);
@@ -207,11 +203,7 @@ public final class SurvivalReimaginedModTabs {
 				|| path.equals("pine_plank")
 				|| path.equals("redwood_plank")
 				|| path.equals("socotra_plank")
-				|| path.equals("willow_plank")
-				|| path.equals("steel_hoe")
-				|| path.equals("steel_saw")
-				|| path.equals("diamond_saw")
-				|| path.equals("ghost_spawn_egg");
+				|| path.equals("willow_plank");
 	}
 
 	private SurvivalReimaginedModTabs() {

@@ -24,19 +24,23 @@ public class CompatTooltipItem extends Item {
     }
 
     public static void appendCompatTooltip(ItemStack stack, List<Component> tooltip) {
-        if (stack.is(INCOMPLETE)) {
-            if (!FabricLoader.getInstance().isModLoaded("biomesoplenty")) {
-                tooltip.add(Component.literal("Requires Biomes 'o' Plenty").withStyle(ChatFormatting.DARK_RED));
-                tooltip.add(Component.literal("Incomplete Compat").withStyle(ChatFormatting.RED));
-            } else {
-                tooltip.add(Component.literal("Incomplete Compat").withStyle(ChatFormatting.RED));
+        boolean requiresRegionsUnexplored = stack.is(REGIONS_UNEXPLORED);
+
+        // Regions Unexplored items can also be in the generic incomplete tag.
+        // Prefer the specific dependency so a single item never shows two requirements.
+        if (requiresRegionsUnexplored) {
+            if (!FabricLoader.getInstance().isModLoaded("regions_unexplored")) {
+                tooltip.add(Component.literal("Requires Regions Unexplored").withStyle(ChatFormatting.DARK_RED));
             }
+            return;
         }
+
+        if (stack.is(INCOMPLETE) && !FabricLoader.getInstance().isModLoaded("biomesoplenty")) {
+            tooltip.add(Component.literal("Requires Biomes 'o' Plenty").withStyle(ChatFormatting.DARK_RED));
+        }
+
         if (stack.is(CREATE) && !FabricLoader.getInstance().isModLoaded("create")) {
             tooltip.add(Component.literal("Requires Create").withStyle(ChatFormatting.DARK_RED));
-        }
-        if (stack.is(REGIONS_UNEXPLORED) && !FabricLoader.getInstance().isModLoaded("regions_unexplored")) {
-            tooltip.add(Component.literal("Requires Regions Unexplored").withStyle(ChatFormatting.DARK_RED));
         }
     }
 
