@@ -224,6 +224,16 @@ public final class SurvivalReimaginedModItems {
 	public static final RegistryEntry<Item> SMALL_COPPER_HANDLE = simple("small_copper_handle");
 	public static final RegistryEntry<Item> BRONZE_HANDLE = simple("bronze_handle");
 	public static final RegistryEntry<Item> SMALL_BRONZE_HANDLE = simple("small_bronze_handle");
+	public static final RegistryEntry<Item> ROUGH_ZINC = simple("rough_zinc");
+	public static final RegistryEntry<Item> ROUGH_BRASS = simple("rough_brass");
+	public static final RegistryEntry<Item> RAW_ZINC_NUGGET = simple("raw_zinc_nugget");
+	public static final RegistryEntry<Item> LIMESTONE_ROCK = block(SurvivalReimaginedModBlocks.LIMESTONE_ROCK);
+	public static final RegistryEntry<Item> VERIDIUM_ROCK = block(SurvivalReimaginedModBlocks.VERIDIUM_ROCK);
+	public static final RegistryEntry<Item> OCHRUM_ROCK = block(SurvivalReimaginedModBlocks.OCHRUM_ROCK);
+	public static final RegistryEntry<Item> CRIMSITE_ROCK = block(SurvivalReimaginedModBlocks.CRIMSITE_ROCK);
+	public static final RegistryEntry<Item> SCORCHIA_ROCK = block(SurvivalReimaginedModBlocks.SCORCHIA_ROCK);
+	public static final RegistryEntry<Item> ASURINE_CRYSTAL = block(SurvivalReimaginedModBlocks.ASURINE_CRYSTAL);
+	public static final RegistryEntry<Item> SCORIA_ROCK = block(SurvivalReimaginedModBlocks.SCORIA_ROCK);
 	public static final RegistryEntry<Item> ROUGH_BRONZE = simple("rough_bronze");
 	public static final RegistryEntry<Item> ROUGH_IRON = simple("rough_iron");
 	public static final RegistryEntry<Item> ROUGH_GOLD = simple("rough_gold");
