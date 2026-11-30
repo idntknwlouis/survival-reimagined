@@ -19,6 +19,42 @@ import java.util.List;
 
 public final class SurvivalReimaginedModTabs {
 	public static final RegistryEntry<CreativeModeTab> SURVIVAL_REIMAGINED = registerTab();
+	public static final RegistryEntry<CreativeModeTab> SR_COMPAT_ITEMS = registerCompatTab();
+
+	private static RegistryEntry<CreativeModeTab> registerCompatTab() {
+		var id = SurvivalReimaginedMod.asResource("sr_compat_items");
+		CreativeModeTab tab = FabricItemGroup.builder()
+				.title(Component.translatable("item_group.survival_reimagined.sr_compat_items"))
+				.icon(() -> new ItemStack(SurvivalReimaginedModItems.HEART.get()))
+				.displayItems((parameters, output) -> {
+					output.accept(SurvivalReimaginedModItems.ROUGH_ZINC.get());
+					output.accept(SurvivalReimaginedModItems.ROUGH_BRASS.get());
+					output.accept(SurvivalReimaginedModItems.RAW_ZINC_NUGGET.get());
+					output.accept(SurvivalReimaginedModItems.LIMESTONE_ROCK.get());
+					output.accept(SurvivalReimaginedModItems.VERIDIUM_ROCK.get());
+					output.accept(SurvivalReimaginedModItems.OCHRUM_ROCK.get());
+					output.accept(SurvivalReimaginedModItems.CRIMSITE_ROCK.get());
+					output.accept(SurvivalReimaginedModItems.SCORCHIA_ROCK.get());
+					output.accept(SurvivalReimaginedModItems.ASURINE_CRYSTAL.get());
+					output.accept(SurvivalReimaginedModItems.SCORIA_ROCK.get());
+				})
+				.build();
+		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, id, tab);
+		return new RegistryEntry<>(id, tab);
+	}
+
+	private static boolean isCompatItem(String path) {
+		return path.equals("rough_zinc")
+				|| path.equals("rough_brass")
+				|| path.equals("raw_zinc_nugget")
+				|| path.equals("limestone_rock")
+				|| path.equals("veridium_rock")
+				|| path.equals("ochrum_rock")
+				|| path.equals("crimsite_rock")
+				|| path.equals("scorchia_rock")
+				|| path.equals("asurine_crystal")
+				|| path.equals("scoria_rock");
+	}
 
 	private SurvivalReimaginedModTabs() {
 	}
@@ -34,7 +70,8 @@ public final class SurvivalReimaginedModTabs {
 						var key = BuiltInRegistries.ITEM.getKey(item);
 						if (key == null || !SurvivalReimaginedMod.MODID.equals(key.getNamespace())
 								|| isHiddenCreativeBlockItem(key.getPath())
-								|| isInternalGeologySegment(item)) {
+								|| isInternalGeologySegment(item)
+								|| isCompatItem(key.getPath())) {
 							return;
 						}
 						items.add(item);
