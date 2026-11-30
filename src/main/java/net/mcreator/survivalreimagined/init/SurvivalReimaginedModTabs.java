@@ -110,6 +110,8 @@ public final class SurvivalReimaginedModTabs {
 					output.accept(SurvivalReimaginedModItems.SOCOTRA_PLANK.get());
 					output.accept(SurvivalReimaginedModItems.WILLOW_PLANK.get());
 					output.accept(SurvivalReimaginedModItems.STEEL_HOE);
+					output.accept(SurvivalReimaginedModItems.STEEL_SAW);
+					output.accept(SurvivalReimaginedModItems.DIAMOND_SAW);
 					output.accept(SurvivalReimaginedModItems.GHOST_SPAWN_EGG.get());
 				})
 				.build();
@@ -201,6 +203,8 @@ public final class SurvivalReimaginedModTabs {
 				|| path.equals("socotra_plank")
 				|| path.equals("willow_plank")
 				|| path.equals("steel_hoe")
+				|| path.equals("steel_saw")
+				|| path.equals("diamond_saw")
 				|| path.equals("ghost_spawn_egg");
 	}
 
